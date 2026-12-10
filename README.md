@@ -3,7 +3,7 @@
 A web application developed for the Software Engineering project. Nutritionists and patients can manage versioned meal plans, food diaries, progress measurements, and data sharing. Patients can record meals and measurements offline and synchronize them when connectivity returns.
 
 ## Requirements
-
+Docker runs the local PostgreSQL database. The NestJS backend runs separately with Node.js, and the React frontend runs in the browser.
 - **Node.js 24.x**
 - **pnpm 11.19.0**: install with `npm install --global pnpm@11.19.0`
 - **Docker with Compose**, running before database setup
