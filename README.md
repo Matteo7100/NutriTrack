@@ -22,6 +22,12 @@ pnpm install:all
 
 Before the first run, copy `software/apps/api/.env.example` to `software/apps/api/.env` (paths relative to the repository root). Keep both files. If `.env` already exists, preserve your current configuration.
 
+```shell
+if (-not (Test-Path 'apps/api/.env')) {
+    Copy-Item 'apps/api/.env.example' 'apps/api/.env'
+}
+```
+
 The application reads its configuration from `.env`. The default settings already match the Docker database, so no changes are needed for the local setup.
 
 If `.env` already exists, skip this step to keep your current settings.
