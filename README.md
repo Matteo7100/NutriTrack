@@ -91,7 +91,7 @@ TEST_DATABASE_URL='postgresql://nutritrack:nutritrack_local@localhost:15432/nutr
 For the **automated browser smoke test**, keep the compiled application running and execute the following command in a second terminal opened in `NutriTrack/software`:
 
 ```shell
-pnpm --dir apps/web test:browser
+pnpm --dir software/apps/web test:browser
 ```
 
 This requires Microsoft Edge and the demo seed. It checks registration, profile updates, associations, meal plans, privacy, photos, and offline synchronization. It modifies demo data and saves screenshots to `software/docs/evidence`.
@@ -114,7 +114,7 @@ Use the compiled application on port `3000` for offline testing. A meal synchron
 |---|---|
 | Run backend from source | `pnpm dev:api` |
 | Run Vite frontend in another terminal | `pnpm dev:web` |
-| Browse the database | `pnpm --dir apps/api exec prisma studio` |
+| Browse the database | `pnpm --dir software/apps/api exec prisma studio` |
 | Stop the application | `Ctrl+C` |
 | Stop the database while preserving data | `docker compose stop db` |
 
